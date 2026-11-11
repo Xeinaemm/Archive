@@ -1,0 +1,33 @@
+[mergetool "vscode"]
+    cmd = code --wait $MERGED
+[difftool "vscode"]
+    cmd = code --wait --diff $LOCAL $REMOTE
+[difftool]
+	prompt = true
+[core]
+	editor = code --wait
+[mergetool]
+	prompt = true
+[alias]
+	start = "!f() { git checkout -b \"$1\" && git push origin -u \"$1\"; }; f"
+	cls = !git reset --hard && git clean -fdx && git remote update --prune && git remote prune origin && git fetch --prune --prune-tags
+	amend = !git commit -a --amend --no-edit -C HEAD && git push -f
+	rollback = reset --hard ORIG_HEAD
+	a = add .
+	rs = reset --soft HEAD~1
+	rh = reset --hard HEAD~1
+	ch = checkout
+	chb = checkout -
+	chm = checkout master
+	chd = checkout develop
+	r = rebase -i
+	pick = log --format=%h -S
+	history = log --graph --pretty=format:'%Cred%h%Creset %w(180,1,2)%s -%C(yellow)%d%Creset %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative -n 100
+	resetAuthor = !git commit --amend --reset-author --no-edit && git push -f
+[rerere]
+	enabled = true
+[user]
+	name = Xeinaemm
+	email = 
+[fetch]
+	pruneTags = true

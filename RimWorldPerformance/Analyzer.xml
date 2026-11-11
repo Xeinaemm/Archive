@@ -1,0 +1,16 @@
+<Analyzer>
+	<RimWorldPerformance>
+		<Types>
+			<li>Xeinaemm.Common.Extensions</li>
+			<li>Xeinaemm.Common.DeconstructionExtensions</li>
+
+			<li>Xeinaemm.Hauling.HaulingExtensions</li>
+			<li>Xeinaemm.Hauling.HaulCache</li>
+			<li>Xeinaemm.Hauling.JobDriver_Xeinaemm_HaulFromInventory</li>
+			<li>Xeinaemm.Hauling.JobDriver_Xeinaemm_HaulToInventory</li>
+			<li>Xeinaemm.Hauling.WorkGiver_Xeinaemm_HaulGeneral</li>
+			
+			<li>Xeinaemm.HarmonyPatches</li>
+		</Types>
+	</RimWorldPerformance>
+</Analyzer>

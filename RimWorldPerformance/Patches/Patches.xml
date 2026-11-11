@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/WorkGiverDef[defName="HaulMerge"]/priorityInType</xpath>
+		<value>
+			<priorityInType>17</priorityInType>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/WorkGiverDef[defName="HaulGeneral"]/priorityInType</xpath>
+		<value>
+			<priorityInType>15</priorityInType> <!--lock vanilla value in case of change-->
+		</value>
+	</Operation>
+</Patch>

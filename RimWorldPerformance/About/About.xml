@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>RimWorld Performance</name>
+	<author>Xeinaemm</author>
+	<supportedVersions>
+		<li>1.6</li>
+	</supportedVersions>
+	<packageId>Xeinaemm.RimWorld.Performance</packageId>
+	<modDependenciesByVersion>
+		<v1.6>
+			<li>
+				<packageId>brrainz.harmony</packageId>
+				<displayName>Harmony</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+				<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			</li>
+		</v1.6>
+	</modDependenciesByVersion>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<url>https://github.com/Xeinaemm/RimWorldPerformance</url>
+	<incompatibleWith>
+		<li>Mehni.PickUpAndHaul</li>
+		<li>Mlie.SmarterDeconstructionAndMining</li>
+	</incompatibleWith>
+	<description>RimWorld's core algorithms have been redesigned to handle massive-scale tasks without performance degradation.
+
+Functionality:
+- Hauling, capable of handling tens of thousands of items across multiple maps at once. Hauling RimCity with 10k things takes ~3 mins for 10 skilled pawns.
+- Smart and safe deconstruction and mining. Tearing down RimCity takes ~3 mins for 10 skilled pawns. Smarter cleaning of the construction site.
+
+Built-in compatibility:
+- Allow Tools - mod automatically adjusts to haul urgently, no need for Haul+
+- Combat Extended
+- Any Extended Storage mod
+
+Incompatible(redundant) mods:
+- Pick Up and Haul
+- Any "smart" deconstruction mod
+	</description>
+</ModMetaData>
